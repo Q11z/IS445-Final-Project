@@ -252,7 +252,7 @@ driver = alt.Chart(hourly).mark_rect(
 ).add_params(
     selection
 ).properties(
-    width=680,
+    width=480,
     height=100,
     title="Average Taxi Pickups by Day Type and Hour"
 )
@@ -292,7 +292,7 @@ driven = alt.Chart(top_zones).mark_bar(
 ).transform_filter(
     selection
 ).properties(
-    width=680,
+    width=480,
     height=350,
     title="Top 10 Pickup Zones for the Selected Period"
 )
