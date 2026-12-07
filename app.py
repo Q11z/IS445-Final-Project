@@ -493,6 +493,12 @@ for name in [
 
 st.subheader("Analysis and Source Code")
 
+st.markdown("""
+- [Project GitHub Repository](https://github.com/Q11z/IS445-Final-Project)
+- [Visualization Source Code](https://github.com/Q11z/IS445-Final-Project/blob/main/app.py)
+- [Data Analysis Notebook](https://github.com/Q11z/IS445-Final-Project/blob/main/Final_Project_Part2.ipynb)
+""")
+
 notebook_path = (
     DATA_DIR.parent / "Final_Project_Part2.ipynb"
 )
