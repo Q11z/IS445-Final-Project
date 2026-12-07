@@ -1,0 +1,481 @@
+day_type,hour,PULocationID,trip_count,LocationID,Borough,Zone,zone_label,avg_daily_trips
+Weekend,1,79,10642,79,Manhattan,East Village,East Village (79),1330.25
+Weekend,0,79,9745,79,Manhattan,East Village,East Village (79),1218.125
+Weekend,2,79,9692,79,Manhattan,East Village,East Village (79),1211.5
+Weekend,2,148,8597,148,Manhattan,Lower East Side,Lower East Side (148),1074.625
+Weekend,1,148,7943,148,Manhattan,Lower East Side,Lower East Side (148),992.875
+Weekday,19,161,22775,161,Manhattan,Midtown Center,Midtown Center (161),990.2173913043479
+Weekday,18,162,22183,162,Manhattan,Midtown East,Midtown East (162),964.4782608695652
+Weekday,20,161,21923,161,Manhattan,Midtown Center,Midtown Center (161),953.1739130434783
+Weekday,15,236,21812,236,Manhattan,Upper East Side North,Upper East Side North (236),948.3478260869565
+Weekday,18,237,21406,237,Manhattan,Upper East Side South,Upper East Side South (237),930.695652173913
+Weekday,18,161,21099,161,Manhattan,Midtown Center,Midtown Center (161),917.3478260869565
+Weekday,19,162,20934,162,Manhattan,Midtown East,Midtown East (162),910.1739130434783
+Weekday,14,237,20910,237,Manhattan,Upper East Side South,Upper East Side South (237),909.1304347826087
+Weekday,15,237,20486,237,Manhattan,Upper East Side South,Upper East Side South (237),890.695652173913
+Weekday,8,236,20290,236,Manhattan,Upper East Side North,Upper East Side North (236),882.1739130434783
+Weekday,17,237,20250,237,Manhattan,Upper East Side South,Upper East Side South (237),880.4347826086956
+Weekday,21,161,20144,161,Manhattan,Midtown Center,Midtown Center (161),875.8260869565217
+Weekday,21,230,19784,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),860.1739130434783
+Weekday,17,236,19527,236,Manhattan,Upper East Side North,Upper East Side North (236),849.0
+Weekday,22,230,19526,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),848.9565217391304
+Weekday,17,161,19015,161,Manhattan,Midtown Center,Midtown Center (161),826.7391304347826
+Weekday,14,161,18944,161,Manhattan,Midtown Center,Midtown Center (161),823.6521739130435
+Weekend,15,237,6565,237,Manhattan,Upper East Side South,Upper East Side South (237),820.625
+Weekend,3,79,6493,79,Manhattan,East Village,East Village (79),811.625
+Weekday,16,236,18581,236,Manhattan,Upper East Side North,Upper East Side North (236),807.8695652173913
+Weekday,18,236,18502,236,Manhattan,Upper East Side North,Upper East Side North (236),804.4347826086956
+Weekday,20,162,18367,162,Manhattan,Midtown East,Midtown East (162),798.5652173913044
+Weekday,14,236,18221,236,Manhattan,Upper East Side North,Upper East Side North (236),792.2173913043479
+Weekday,15,161,18179,161,Manhattan,Midtown Center,Midtown Center (161),790.3913043478261
+Weekend,14,237,6319,237,Manhattan,Upper East Side South,Upper East Side South (237),789.875
+Weekend,3,148,6281,148,Manhattan,Lower East Side,Lower East Side (148),785.125
+Weekend,12,236,6255,236,Manhattan,Upper East Side North,Upper East Side North (236),781.875
+Weekday,12,237,17983,237,Manhattan,Upper East Side South,Upper East Side South (237),781.8695652173913
+Weekday,13,237,17966,237,Manhattan,Upper East Side South,Upper East Side South (237),781.1304347826087
+Weekday,16,237,17937,237,Manhattan,Upper East Side South,Upper East Side South (237),779.8695652173913
+Weekday,8,237,17794,237,Manhattan,Upper East Side South,Upper East Side South (237),773.6521739130435
+Weekend,16,237,6175,237,Manhattan,Upper East Side South,Upper East Side South (237),771.875
+Weekday,16,161,17743,161,Manhattan,Midtown Center,Midtown Center (161),771.4347826086956
+Weekday,19,237,17531,237,Manhattan,Upper East Side South,Upper East Side South (237),762.2173913043479
+Weekday,12,236,17331,236,Manhattan,Upper East Side North,Upper East Side North (236),753.5217391304348
+Weekend,0,148,6028,148,Manhattan,Lower East Side,Lower East Side (148),753.5
+Weekend,13,236,6027,236,Manhattan,Upper East Side North,Upper East Side North (236),753.375
+Weekday,13,161,17217,161,Manhattan,Midtown Center,Midtown Center (161),748.5652173913044
+Weekday,17,162,17143,162,Manhattan,Midtown East,Midtown East (162),745.3478260869565
+Weekend,0,249,5958,249,Manhattan,West Village,West Village (249),744.75
+Weekend,23,79,5951,79,Manhattan,East Village,East Village (79),743.875
+Weekday,21,162,17028,162,Manhattan,Midtown East,Midtown East (162),740.3478260869565
+Weekday,19,234,17025,234,Manhattan,Union Sq,Union Sq (234),740.2173913043479
+Weekend,15,236,5900,236,Manhattan,Upper East Side North,Upper East Side North (236),737.5
+Weekday,22,161,16938,161,Manhattan,Midtown Center,Midtown Center (161),736.4347826086956
+Weekday,18,234,16763,234,Manhattan,Union Sq,Union Sq (234),728.8260869565217
+Weekend,14,236,5821,236,Manhattan,Upper East Side North,Upper East Side North (236),727.625
+Weekday,9,236,16725,236,Manhattan,Upper East Side North,Upper East Side North (236),727.1739130434783
+Weekday,18,230,16722,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),727.0434782608696
+Weekday,9,237,16684,237,Manhattan,Upper East Side South,Upper East Side South (237),725.3913043478261
+Weekend,13,237,5749,237,Manhattan,Upper East Side South,Upper East Side South (237),718.625
+Weekend,17,237,5745,237,Manhattan,Upper East Side South,Upper East Side South (237),718.125
+Weekend,16,236,5741,236,Manhattan,Upper East Side North,Upper East Side North (236),717.625
+Weekday,20,234,16486,234,Manhattan,Union Sq,Union Sq (234),716.7826086956521
+Weekday,18,163,16401,163,Manhattan,Midtown North,Midtown North (163),713.0869565217391
+Weekend,12,237,5700,237,Manhattan,Upper East Side South,Upper East Side South (237),712.5
+Weekday,20,230,16386,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),712.4347826086956
+Weekday,19,230,16251,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),706.5652173913044
+Weekday,7,236,16188,236,Manhattan,Upper East Side North,Upper East Side North (236),703.8260869565217
+Weekend,22,230,5594,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),699.25
+Weekday,12,161,16070,161,Manhattan,Midtown Center,Midtown Center (161),698.695652173913
+Weekday,13,236,16049,236,Manhattan,Upper East Side North,Upper East Side North (236),697.7826086956521
+Weekday,11,236,16036,236,Manhattan,Upper East Side North,Upper East Side North (236),697.2173913043479
+Weekend,17,236,5572,236,Manhattan,Upper East Side North,Upper East Side North (236),696.5
+Weekday,11,237,16018,237,Manhattan,Upper East Side South,Upper East Side South (237),696.4347826086956
+Weekday,21,234,15758,234,Manhattan,Union Sq,Union Sq (234),685.1304347826087
+Weekend,18,142,5481,142,Manhattan,Lincoln Square East,Lincoln Square East (142),685.125
+Weekend,18,236,5479,236,Manhattan,Upper East Side North,Upper East Side North (236),684.875
+Weekday,10,236,15673,236,Manhattan,Upper East Side North,Upper East Side North (236),681.4347826086956
+Weekday,7,186,15408,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),669.9130434782609
+Weekend,1,249,5333,249,Manhattan,West Village,West Village (249),666.625
+Weekend,11,236,5321,236,Manhattan,Upper East Side North,Upper East Side North (236),665.125
+Weekend,21,230,5288,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),661.0
+Weekend,18,237,5268,237,Manhattan,Upper East Side South,Upper East Side South (237),658.5
+Weekend,22,79,5211,79,Manhattan,East Village,East Village (79),651.375
+Weekday,10,237,14958,237,Manhattan,Upper East Side South,Upper East Side South (237),650.3478260869565
+Weekday,19,170,14707,170,Manhattan,Murray Hill,Murray Hill (170),639.4347826086956
+Weekday,18,170,14677,170,Manhattan,Murray Hill,Murray Hill (170),638.1304347826087
+Weekend,17,142,5098,142,Manhattan,Lincoln Square East,Lincoln Square East (142),637.25
+Weekday,19,163,14548,163,Manhattan,Midtown North,Midtown North (163),632.5217391304348
+Weekend,17,161,5047,161,Manhattan,Midtown Center,Midtown Center (161),630.875
+Weekend,1,114,5039,114,Manhattan,Greenwich Village South,Greenwich Village South (114),629.875
+Weekday,19,236,14477,236,Manhattan,Upper East Side North,Upper East Side North (236),629.4347826086956
+Weekend,18,161,4996,161,Manhattan,Midtown Center,Midtown Center (161),624.5
+Weekday,6,186,14340,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),623.4782608695652
+Weekday,8,170,14293,170,Manhattan,Murray Hill,Murray Hill (170),621.4347826086956
+Weekday,11,161,14238,161,Manhattan,Midtown Center,Midtown Center (161),619.0434782608696
+Weekday,20,237,14212,237,Manhattan,Upper East Side South,Upper East Side South (237),617.9130434782609
+Weekend,0,48,4943,48,Manhattan,Clinton East,Clinton East (48),617.875
+Weekday,21,142,14182,142,Manhattan,Lincoln Square East,Lincoln Square East (142),616.6086956521739
+Weekend,21,79,4928,79,Manhattan,East Village,East Village (79),616.0
+Weekday,17,234,14096,234,Manhattan,Union Sq,Union Sq (234),612.8695652173913
+Weekend,15,142,4893,142,Manhattan,Lincoln Square East,Lincoln Square East (142),611.625
+Weekday,18,142,14065,142,Manhattan,Lincoln Square East,Lincoln Square East (142),611.5217391304348
+Weekday,22,142,13951,142,Manhattan,Lincoln Square East,Lincoln Square East (142),606.5652173913044
+Weekday,7,237,13853,237,Manhattan,Upper East Side South,Upper East Side South (237),602.304347826087
+Weekend,16,142,4797,142,Manhattan,Lincoln Square East,Lincoln Square East (142),599.625
+Weekend,18,186,4781,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),597.625
+Weekday,23,230,13743,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),597.5217391304348
+Weekend,19,142,4780,142,Manhattan,Lincoln Square East,Lincoln Square East (142),597.5
+Weekend,17,239,4772,239,Manhattan,Upper West Side South,Upper West Side South (239),596.5
+Weekday,22,48,13707,48,Manhattan,Clinton East,Clinton East (48),595.9565217391304
+Weekday,9,186,13686,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),595.0434782608696
+Weekend,16,161,4752,161,Manhattan,Midtown Center,Midtown Center (161),594.0
+Weekday,14,162,13594,162,Manhattan,Midtown East,Midtown East (162),591.0434782608696
+Weekend,18,230,4712,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),589.0
+Weekend,15,239,4707,239,Manhattan,Upper West Side South,Upper West Side South (239),588.375
+Weekend,0,114,4702,114,Manhattan,Greenwich Village South,Greenwich Village South (114),587.75
+Weekend,20,79,4687,79,Manhattan,East Village,East Village (79),585.875
+Weekday,9,170,13455,170,Manhattan,Murray Hill,Murray Hill (170),585.0
+Weekend,22,142,4678,142,Manhattan,Lincoln Square East,Lincoln Square East (142),584.75
+Weekend,10,236,4678,236,Manhattan,Upper East Side North,Upper East Side North (236),584.75
+Weekend,16,239,4667,239,Manhattan,Upper West Side South,Upper West Side South (239),583.375
+Weekend,15,234,4658,234,Manhattan,Union Sq,Union Sq (234),582.25
+Weekday,17,230,13378,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),581.6521739130435
+Weekend,12,239,4635,239,Manhattan,Upper West Side South,Upper West Side South (239),579.375
+Weekday,19,186,13277,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),577.2608695652174
+Weekday,22,234,13250,234,Manhattan,Union Sq,Union Sq (234),576.0869565217391
+Weekday,21,138,13233,138,Queens,LaGuardia Airport,LaGuardia Airport (138),575.3478260869565
+Weekend,17,230,4601,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),575.125
+Weekend,0,230,4585,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),573.125
+Weekday,13,162,13161,162,Manhattan,Midtown East,Midtown East (162),572.2173913043479
+Weekend,12,186,4576,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),572.0
+Weekday,21,237,13108,237,Manhattan,Upper East Side South,Upper East Side South (237),569.9130434782609
+Weekday,15,162,13097,162,Manhattan,Midtown East,Midtown East (162),569.4347826086956
+Weekday,18,186,13090,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),569.1304347826087
+Weekday,22,162,13059,162,Manhattan,Midtown East,Midtown East (162),567.7826086956521
+Weekday,21,48,13022,48,Manhattan,Clinton East,Clinton East (48),566.1739130434783
+Weekday,17,163,13002,163,Manhattan,Midtown North,Midtown North (163),565.304347826087
+Weekday,8,186,12999,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),565.1739130434783
+Weekday,12,162,12987,162,Manhattan,Midtown East,Midtown East (162),564.6521739130435
+Weekend,19,161,4508,161,Manhattan,Midtown Center,Midtown Center (161),563.5
+Weekend,14,239,4484,239,Manhattan,Upper West Side South,Upper West Side South (239),560.5
+Weekend,19,186,4472,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),559.0
+Weekend,13,239,4467,239,Manhattan,Upper West Side South,Upper West Side South (239),558.375
+Weekend,19,236,4463,236,Manhattan,Upper East Side North,Upper East Side North (236),557.875
+Weekend,18,234,4463,234,Manhattan,Union Sq,Union Sq (234),557.875
+Weekend,23,230,4459,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),557.375
+Weekday,20,170,12810,170,Manhattan,Murray Hill,Murray Hill (170),556.9565217391304
+Weekday,16,162,12791,162,Manhattan,Midtown East,Midtown East (162),556.1304347826087
+Weekend,22,48,4445,48,Manhattan,Clinton East,Clinton East (48),555.625
+Weekend,11,237,4444,237,Manhattan,Upper East Side South,Upper East Side South (237),555.5
+Weekend,15,161,4433,161,Manhattan,Midtown Center,Midtown Center (161),554.125
+Weekday,19,142,12582,142,Manhattan,Lincoln Square East,Lincoln Square East (142),547.0434782608696
+Weekend,19,79,4374,79,Manhattan,East Village,East Village (79),546.75
+Weekday,16,138,12558,138,Queens,LaGuardia Airport,LaGuardia Airport (138),546.0
+Weekend,13,186,4360,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),545.0
+Weekend,19,237,4358,237,Manhattan,Upper East Side South,Upper East Side South (237),544.75
+Weekday,22,79,12507,79,Manhattan,East Village,East Village (79),543.7826086956521
+Weekday,10,186,12495,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),543.2608695652174
+Weekend,2,114,4342,114,Manhattan,Greenwich Village South,Greenwich Village South (114),542.75
+Weekday,20,163,12479,163,Manhattan,Midtown North,Midtown North (163),542.5652173913044
+Weekend,19,234,4337,234,Manhattan,Union Sq,Union Sq (234),542.125
+Weekday,17,170,12386,170,Manhattan,Murray Hill,Murray Hill (170),538.5217391304348
+Weekday,14,234,12380,234,Manhattan,Union Sq,Union Sq (234),538.2608695652174
+Weekend,16,234,4300,234,Manhattan,Union Sq,Union Sq (234),537.5
+Weekend,14,234,4287,234,Manhattan,Union Sq,Union Sq (234),535.875
+Weekday,17,138,12243,138,Queens,LaGuardia Airport,LaGuardia Airport (138),532.304347826087
+Weekend,18,79,4255,79,Manhattan,East Village,East Village (79),531.875
+Weekday,12,170,12144,170,Manhattan,Murray Hill,Murray Hill (170),528.0
+Weekend,21,142,4216,142,Manhattan,Lincoln Square East,Lincoln Square East (142),527.0
+Weekend,18,239,4212,239,Manhattan,Upper West Side South,Upper West Side South (239),526.5
+Weekend,19,230,4204,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),525.5
+Weekend,18,48,4200,48,Manhattan,Clinton East,Clinton East (48),525.0
+Weekday,11,170,12056,170,Manhattan,Murray Hill,Murray Hill (170),524.1739130434783
+Weekday,8,162,12050,162,Manhattan,Midtown East,Midtown East (162),523.9130434782609
+Weekend,17,234,4173,234,Manhattan,Union Sq,Union Sq (234),521.625
+Weekday,14,163,11966,163,Manhattan,Midtown North,Midtown North (163),520.2608695652174
+Weekday,11,162,11965,162,Manhattan,Midtown East,Midtown East (162),520.2173913043479
+Weekday,17,142,11962,142,Manhattan,Lincoln Square East,Lincoln Square East (142),520.0869565217391
+Weekday,15,234,11962,234,Manhattan,Union Sq,Union Sq (234),520.0869565217391
+Weekend,2,249,4156,249,Manhattan,West Village,West Village (249),519.5
+Weekday,10,170,11939,170,Manhattan,Murray Hill,Murray Hill (170),519.0869565217391
+Weekday,20,138,11920,138,Queens,LaGuardia Airport,LaGuardia Airport (138),518.2608695652174
+Weekday,14,170,11919,170,Manhattan,Murray Hill,Murray Hill (170),518.2173913043479
+Weekday,8,141,11900,141,Manhattan,Lenox Hill West,Lenox Hill West (141),517.3913043478261
+Weekend,11,186,4123,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),515.375
+Weekend,16,230,4115,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),514.375
+Weekday,21,186,11810,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),513.4782608695652
+Weekend,11,239,4104,239,Manhattan,Upper West Side South,Upper West Side South (239),513.0
+Weekend,13,142,4102,142,Manhattan,Lincoln Square East,Lincoln Square East (142),512.75
+Weekday,9,162,11782,162,Manhattan,Midtown East,Midtown East (162),512.2608695652174
+Weekday,21,79,11721,79,Manhattan,East Village,East Village (79),509.60869565217394
+Weekend,13,234,4076,234,Manhattan,Union Sq,Union Sq (234),509.5
+Weekend,0,234,4054,234,Manhattan,Union Sq,Union Sq (234),506.75
+Weekend,14,142,4054,142,Manhattan,Lincoln Square East,Lincoln Square East (142),506.75
+Weekday,15,170,11642,170,Manhattan,Murray Hill,Murray Hill (170),506.17391304347825
+Weekday,13,170,11561,170,Manhattan,Murray Hill,Murray Hill (170),502.6521739130435
+Weekend,23,48,4017,48,Manhattan,Clinton East,Clinton East (48),502.125
+Weekend,15,186,4007,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),500.875
+Weekend,17,186,4007,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),500.875
+Weekday,7,48,11520,48,Manhattan,Clinton East,Clinton East (48),500.8695652173913
+Weekend,12,161,4006,161,Manhattan,Midtown Center,Midtown Center (161),500.75
+Weekday,10,161,11500,161,Manhattan,Midtown Center,Midtown Center (161),500.0
+Weekend,14,161,3997,161,Manhattan,Midtown Center,Midtown Center (161),499.625
+Weekend,19,48,3993,48,Manhattan,Clinton East,Clinton East (48),499.125
+Weekend,17,48,3984,48,Manhattan,Clinton East,Clinton East (48),498.0
+Weekday,15,142,11440,142,Manhattan,Lincoln Square East,Lincoln Square East (142),497.39130434782606
+Weekday,22,186,11424,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),496.69565217391306
+Weekend,23,249,3973,249,Manhattan,West Village,West Village (249),496.625
+Weekday,15,138,11422,138,Queens,LaGuardia Airport,LaGuardia Airport (138),496.60869565217394
+Weekday,15,239,11416,239,Manhattan,Upper West Side South,Upper West Side South (239),496.3478260869565
+Weekend,13,161,3954,161,Manhattan,Midtown Center,Midtown Center (161),494.25
+Weekday,16,234,11346,234,Manhattan,Union Sq,Union Sq (234),493.30434782608694
+Weekend,15,138,3944,138,Queens,LaGuardia Airport,LaGuardia Airport (138),493.0
+Weekday,23,79,11330,79,Manhattan,East Village,East Village (79),492.60869565217394
+Weekday,15,163,11317,163,Manhattan,Midtown North,Midtown North (163),492.04347826086956
+Weekend,16,186,3935,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),491.875
+Weekend,12,141,3916,141,Manhattan,Lenox Hill West,Lenox Hill West (141),489.5
+Weekend,20,186,3898,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),487.25
+Weekend,12,142,3892,142,Manhattan,Lincoln Square East,Lincoln Square East (142),486.5
+Weekend,12,170,3888,170,Manhattan,Murray Hill,Murray Hill (170),486.0
+Weekend,9,236,3876,236,Manhattan,Upper East Side North,Upper East Side North (236),484.5
+Weekend,10,239,3868,239,Manhattan,Upper West Side South,Upper West Side South (239),483.5
+Weekend,20,142,3860,142,Manhattan,Lincoln Square East,Lincoln Square East (142),482.5
+Weekend,1,48,3858,48,Manhattan,Clinton East,Clinton East (48),482.25
+Weekend,14,186,3852,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),481.5
+Weekday,13,234,11070,234,Manhattan,Union Sq,Union Sq (234),481.30434782608694
+Weekday,20,142,11047,142,Manhattan,Lincoln Square East,Lincoln Square East (142),480.30434782608694
+Weekday,20,186,11028,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),479.4782608695652
+Weekday,10,138,11013,138,Queens,LaGuardia Airport,LaGuardia Airport (138),478.82608695652175
+Weekday,14,138,10951,138,Queens,LaGuardia Airport,LaGuardia Airport (138),476.1304347826087
+Weekend,20,234,3794,234,Manhattan,Union Sq,Union Sq (234),474.25
+Weekday,9,161,10870,161,Manhattan,Midtown Center,Midtown Center (161),472.60869565217394
+Weekend,21,48,3776,48,Manhattan,Clinton East,Clinton East (48),472.0
+Weekday,14,142,10856,142,Manhattan,Lincoln Square East,Lincoln Square East (142),472.0
+Weekday,16,230,10854,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),471.9130434782609
+Weekend,17,138,3760,138,Queens,LaGuardia Airport,LaGuardia Airport (138),470.0
+Weekday,13,163,10795,163,Manhattan,Midtown North,Midtown North (163),469.3478260869565
+Weekend,19,239,3751,239,Manhattan,Upper West Side South,Upper West Side South (239),468.875
+Weekday,8,140,10776,140,Manhattan,Lenox Hill East,Lenox Hill East (140),468.5217391304348
+Weekday,14,239,10774,239,Manhattan,Upper West Side South,Upper West Side South (239),468.4347826086956
+Weekend,22,249,3744,249,Manhattan,West Village,West Village (249),468.0
+Weekend,16,138,3739,138,Queens,LaGuardia Airport,LaGuardia Airport (138),467.375
+Weekend,15,132,3734,132,Queens,JFK Airport,JFK Airport (132),466.75
+Weekend,11,141,3725,141,Manhattan,Lenox Hill West,Lenox Hill West (141),465.625
+Weekday,16,163,10702,163,Manhattan,Midtown North,Midtown North (163),465.30434782608694
+Weekend,11,170,3722,170,Manhattan,Murray Hill,Murray Hill (170),465.25
+Weekday,8,48,10658,48,Manhattan,Clinton East,Clinton East (48),463.39130434782606
+Weekday,11,186,10658,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),463.39130434782606
+Weekday,12,186,10653,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),463.17391304347825
+Weekday,7,170,10641,170,Manhattan,Murray Hill,Murray Hill (170),462.6521739130435
+Weekend,10,237,3700,237,Manhattan,Upper East Side South,Upper East Side South (237),462.5
+Weekday,23,161,10623,161,Manhattan,Midtown Center,Midtown Center (161),461.8695652173913
+Weekend,21,138,3694,138,Queens,LaGuardia Airport,LaGuardia Airport (138),461.75
+Weekday,11,138,10604,138,Queens,LaGuardia Airport,LaGuardia Airport (138),461.04347826086956
+Weekend,13,162,3688,162,Manhattan,Midtown East,Midtown East (162),461.0
+Weekday,6,48,10601,48,Manhattan,Clinton East,Clinton East (48),460.9130434782609
+Weekend,16,132,3685,132,Queens,JFK Airport,JFK Airport (132),460.625
+Weekend,12,162,3682,162,Manhattan,Midtown East,Midtown East (162),460.25
+Weekday,10,162,10536,162,Manhattan,Midtown East,Midtown East (162),458.0869565217391
+Weekend,22,234,3662,234,Manhattan,Union Sq,Union Sq (234),457.75
+Weekend,15,230,3662,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),457.75
+Weekend,21,186,3661,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),457.625
+Weekday,12,138,10499,138,Queens,LaGuardia Airport,LaGuardia Airport (138),456.4782608695652
+Weekend,11,161,3650,161,Manhattan,Midtown Center,Midtown Center (161),456.25
+Weekday,13,186,10492,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),456.17391304347825
+Weekday,16,239,10470,239,Manhattan,Upper West Side South,Upper West Side South (239),455.2173913043478
+Weekday,7,141,10419,141,Manhattan,Lenox Hill West,Lenox Hill West (141),453.0
+Weekend,21,132,3624,132,Queens,JFK Airport,JFK Airport (132),453.0
+Weekday,16,170,10385,170,Manhattan,Murray Hill,Murray Hill (170),451.5217391304348
+Weekend,11,230,3599,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),449.875
+Weekday,22,138,10338,138,Queens,LaGuardia Airport,LaGuardia Airport (138),449.4782608695652
+Weekend,12,234,3593,234,Manhattan,Union Sq,Union Sq (234),449.125
+Weekend,13,141,3589,141,Manhattan,Lenox Hill West,Lenox Hill West (141),448.625
+Weekday,8,238,10293,238,Manhattan,Upper West Side North,Upper West Side North (238),447.5217391304348
+Weekend,21,234,3579,234,Manhattan,Union Sq,Union Sq (234),447.375
+Weekend,0,107,3573,107,Manhattan,Gramercy,Gramercy (107),446.625
+Weekend,11,142,3565,142,Manhattan,Lincoln Square East,Lincoln Square East (142),445.625
+Weekend,22,186,3532,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),441.5
+Weekend,22,132,3522,132,Queens,JFK Airport,JFK Airport (132),440.25
+Weekend,20,132,3520,132,Queens,JFK Airport,JFK Airport (132),440.0
+Weekend,23,234,3507,234,Manhattan,Union Sq,Union Sq (234),438.375
+Weekend,13,170,3507,170,Manhattan,Murray Hill,Murray Hill (170),438.375
+Weekend,10,230,3501,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),437.625
+Weekend,10,141,3500,141,Manhattan,Lenox Hill West,Lenox Hill West (141),437.5
+Weekend,11,48,3491,48,Manhattan,Clinton East,Clinton East (48),436.375
+Weekday,7,162,10012,162,Manhattan,Midtown East,Midtown East (162),435.30434782608694
+Weekday,9,48,9995,48,Manhattan,Clinton East,Clinton East (48),434.5652173913044
+Weekday,22,249,9974,249,Manhattan,West Village,West Village (249),433.6521739130435
+Weekend,14,162,3468,162,Manhattan,Midtown East,Midtown East (162),433.5
+Weekday,12,230,9970,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),433.4782608695652
+Weekday,9,141,9925,141,Manhattan,Lenox Hill West,Lenox Hill West (141),431.5217391304348
+Weekday,9,138,9899,138,Queens,LaGuardia Airport,LaGuardia Airport (138),430.39130434782606
+Weekday,12,163,9896,163,Manhattan,Midtown North,Midtown North (163),430.2608695652174
+Weekday,13,230,9892,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),430.0869565217391
+Weekday,8,142,9881,142,Manhattan,Lincoln Square East,Lincoln Square East (142),429.60869565217394
+Weekday,13,142,9839,142,Manhattan,Lincoln Square East,Lincoln Square East (142),427.7826086956522
+Weekday,6,100,9831,100,Manhattan,Garment District,Garment District (100),427.4347826086956
+Weekend,20,48,3419,48,Manhattan,Clinton East,Clinton East (48),427.375
+Weekday,23,234,9810,234,Manhattan,Union Sq,Union Sq (234),426.5217391304348
+Weekday,11,230,9792,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),425.7391304347826
+Weekend,14,141,3393,141,Manhattan,Lenox Hill West,Lenox Hill West (141),424.125
+Weekend,21,249,3381,249,Manhattan,West Village,West Village (249),422.625
+Weekend,20,230,3377,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),422.125
+Weekend,0,68,3369,68,Manhattan,East Chelsea,East Chelsea (68),421.125
+Weekday,12,239,9654,239,Manhattan,Upper West Side South,Upper West Side South (239),419.7391304347826
+Weekday,23,48,9630,48,Manhattan,Clinton East,Clinton East (48),418.69565217391306
+Weekend,14,163,3349,163,Manhattan,Midtown North,Midtown North (163),418.625
+Weekend,10,238,3345,238,Manhattan,Upper West Side North,Upper West Side North (238),418.125
+Weekday,9,142,9524,142,Manhattan,Lincoln Square East,Lincoln Square East (142),414.0869565217391
+Weekday,7,100,9513,100,Manhattan,Garment District,Garment District (100),413.60869565217394
+Weekend,10,170,3291,170,Manhattan,Murray Hill,Murray Hill (170),411.375
+Weekend,20,249,3262,249,Manhattan,West Village,West Village (249),407.75
+Weekend,22,161,3235,161,Manhattan,Midtown Center,Midtown Center (161),404.375
+Weekday,11,163,9276,163,Manhattan,Midtown North,Midtown North (163),403.30434782608694
+Weekend,2,68,3217,68,Manhattan,East Chelsea,East Chelsea (68),402.125
+Weekend,23,107,3213,107,Manhattan,Gramercy,Gramercy (107),401.625
+Weekend,10,48,3183,48,Manhattan,Clinton East,Clinton East (48),397.875
+Weekend,23,142,3182,142,Manhattan,Lincoln Square East,Lincoln Square East (142),397.75
+Weekend,20,236,3160,236,Manhattan,Upper East Side North,Upper East Side North (236),395.0
+Weekend,10,142,3157,142,Manhattan,Lincoln Square East,Lincoln Square East (142),394.625
+Weekend,1,68,3146,68,Manhattan,East Chelsea,East Chelsea (68),393.25
+Weekend,20,237,3133,237,Manhattan,Upper East Side South,Upper East Side South (237),391.625
+Weekday,23,138,8954,138,Queens,LaGuardia Airport,LaGuardia Airport (138),389.30434782608694
+Weekend,9,239,3090,239,Manhattan,Upper West Side South,Upper West Side South (239),386.25
+Weekday,10,142,8883,142,Manhattan,Lincoln Square East,Lincoln Square East (142),386.2173913043478
+Weekday,10,239,8841,239,Manhattan,Upper West Side South,Upper West Side South (239),384.39130434782606
+Weekend,4,79,3069,79,Manhattan,East Village,East Village (79),383.625
+Weekend,0,164,3054,164,Manhattan,Midtown South,Midtown South (164),381.75
+Weekday,11,239,8756,239,Manhattan,Upper West Side South,Upper West Side South (239),380.69565217391306
+Weekday,10,141,8717,141,Manhattan,Lenox Hill West,Lenox Hill West (141),379.0
+Weekday,23,249,8665,249,Manhattan,West Village,West Village (249),376.7391304347826
+Weekend,9,237,3012,237,Manhattan,Upper East Side South,Upper East Side South (237),376.5
+Weekend,23,148,3008,148,Manhattan,Lower East Side,Lower East Side (148),376.0
+Weekend,10,263,3003,263,Manhattan,Yorkville West,Yorkville West (263),375.375
+Weekday,7,107,8604,107,Manhattan,Gramercy,Gramercy (107),374.0869565217391
+Weekend,1,234,2980,234,Manhattan,Union Sq,Union Sq (234),372.5
+Weekend,3,68,2964,68,Manhattan,East Chelsea,East Chelsea (68),370.5
+Weekend,2,48,2953,48,Manhattan,Clinton East,Clinton East (48),369.125
+Weekend,9,238,2886,238,Manhattan,Upper West Side North,Upper West Side North (238),360.75
+Weekend,1,230,2879,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),359.875
+Weekend,23,114,2865,114,Manhattan,Greenwich Village South,Greenwich Village South (114),358.125
+Weekend,1,164,2860,164,Manhattan,Midtown South,Midtown South (164),357.5
+Weekday,7,140,8200,140,Manhattan,Lenox Hill East,Lenox Hill East (140),356.5217391304348
+Weekend,23,138,2851,138,Queens,LaGuardia Airport,LaGuardia Airport (138),356.375
+Weekend,1,107,2847,107,Manhattan,Gramercy,Gramercy (107),355.875
+Weekend,9,230,2839,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),354.875
+Weekday,23,162,8118,162,Manhattan,Midtown East,Midtown East (162),352.95652173913044
+Weekend,22,107,2816,107,Manhattan,Gramercy,Gramercy (107),352.0
+Weekend,3,114,2787,114,Manhattan,Greenwich Village South,Greenwich Village South (114),348.375
+Weekend,21,161,2770,161,Manhattan,Midtown Center,Midtown Center (161),346.25
+Weekday,23,142,7937,142,Manhattan,Lincoln Square East,Lincoln Square East (142),345.0869565217391
+Weekend,9,48,2728,48,Manhattan,Clinton East,Clinton East (48),341.0
+Weekend,3,249,2728,249,Manhattan,West Village,West Village (249),341.0
+Weekday,23,132,7584,132,Queens,JFK Airport,JFK Airport (132),329.7391304347826
+Weekend,9,141,2626,141,Manhattan,Lenox Hill West,Lenox Hill West (141),328.25
+Weekend,4,148,2574,148,Manhattan,Lower East Side,Lower East Side (148),321.75
+Weekend,9,142,2574,142,Manhattan,Lincoln Square East,Lincoln Square East (142),321.75
+Weekday,0,230,7362,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),320.0869565217391
+Weekend,2,158,2498,158,Manhattan,Meatpacking/West Village West,Meatpacking/West Village West (158),312.25
+Weekend,8,236,2387,236,Manhattan,Upper East Side North,Upper East Side North (236),298.375
+Weekend,3,48,2385,48,Manhattan,Clinton East,Clinton East (48),298.125
+Weekday,0,132,6831,132,Queens,JFK Airport,JFK Airport (132),297.0
+Weekend,9,186,2358,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),294.75
+Weekday,6,236,6772,236,Manhattan,Upper East Side North,Upper East Side North (236),294.4347826086956
+Weekend,2,164,2348,164,Manhattan,Midtown South,Midtown South (164),293.5
+Weekend,9,263,2336,263,Manhattan,Yorkville West,Yorkville West (263),292.0
+Weekday,0,79,6691,79,Manhattan,East Village,East Village (79),290.9130434782609
+Weekend,2,234,2276,234,Manhattan,Union Sq,Union Sq (234),284.5
+Weekend,2,107,2179,107,Manhattan,Gramercy,Gramercy (107),272.375
+Weekday,0,48,6241,48,Manhattan,Clinton East,Clinton East (48),271.3478260869565
+Weekday,0,161,6166,161,Manhattan,Midtown Center,Midtown Center (161),268.0869565217391
+Weekday,6,132,6080,132,Queens,JFK Airport,JFK Airport (132),264.3478260869565
+Weekend,8,48,2001,48,Manhattan,Clinton East,Clinton East (48),250.125
+Weekend,3,158,1934,158,Manhattan,Meatpacking/West Village West,Meatpacking/West Village West (158),241.75
+Weekday,6,162,5541,162,Manhattan,Midtown East,Midtown East (162),240.91304347826087
+Weekday,6,170,5501,170,Manhattan,Murray Hill,Murray Hill (170),239.17391304347825
+Weekend,8,239,1889,239,Manhattan,Upper West Side South,Upper West Side South (239),236.125
+Weekend,8,230,1870,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),233.75
+Weekend,3,246,1854,246,Manhattan,West Chelsea/Hudson Yards,West Chelsea/Hudson Yards (246),231.75
+Weekend,4,48,1842,48,Manhattan,Clinton East,Clinton East (48),230.25
+Weekday,6,107,5213,107,Manhattan,Gramercy,Gramercy (107),226.65217391304347
+Weekend,8,238,1797,238,Manhattan,Upper West Side North,Upper West Side North (238),224.625
+Weekday,0,234,5061,234,Manhattan,Union Sq,Union Sq (234),220.04347826086956
+Weekend,8,237,1734,237,Manhattan,Upper East Side South,Upper East Side South (237),216.75
+Weekend,3,164,1715,164,Manhattan,Midtown South,Midtown South (164),214.375
+Weekday,1,79,4913,79,Manhattan,East Village,East Village (79),213.6086956521739
+Weekend,4,68,1691,68,Manhattan,East Chelsea,East Chelsea (68),211.375
+Weekend,6,132,1676,132,Queens,JFK Airport,JFK Airport (132),209.5
+Weekday,6,141,4815,141,Manhattan,Lenox Hill West,Lenox Hill West (141),209.34782608695653
+Weekday,5,48,4792,48,Manhattan,Clinton East,Clinton East (48),208.34782608695653
+Weekday,0,249,4765,249,Manhattan,West Village,West Village (249),207.17391304347825
+Weekend,8,186,1656,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),207.0
+Weekend,7,132,1639,132,Queens,JFK Airport,JFK Airport (132),204.875
+Weekend,8,141,1637,141,Manhattan,Lenox Hill West,Lenox Hill West (141),204.625
+Weekday,6,263,4687,263,Manhattan,Yorkville West,Yorkville West (263),203.7826086956522
+Weekend,8,263,1593,263,Manhattan,Yorkville West,Yorkville West (263),199.125
+Weekend,3,144,1590,144,Manhattan,Little Italy/NoLiTa,Little Italy/NoLiTa (144),198.75
+Weekend,8,142,1566,142,Manhattan,Lincoln Square East,Lincoln Square East (142),195.75
+Weekday,1,230,4426,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),192.43478260869566
+Weekday,1,48,4353,48,Manhattan,Clinton East,Clinton East (48),189.2608695652174
+Weekend,4,230,1458,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),182.25
+Weekday,0,162,4188,162,Manhattan,Midtown East,Midtown East (162),182.08695652173913
+Weekend,7,48,1447,48,Manhattan,Clinton East,Clinton East (48),180.875
+Weekday,0,148,4045,148,Manhattan,Lower East Side,Lower East Side (148),175.8695652173913
+Weekend,4,164,1404,164,Manhattan,Midtown South,Midtown South (164),175.5
+Weekend,4,246,1403,246,Manhattan,West Chelsea/Hudson Yards,West Chelsea/Hudson Yards (246),175.375
+Weekday,0,68,4032,68,Manhattan,East Chelsea,East Chelsea (68),175.30434782608697
+Weekend,5,132,1368,132,Queens,JFK Airport,JFK Airport (132),171.0
+Weekend,7,186,1328,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),166.0
+Weekday,5,100,3755,100,Manhattan,Garment District,Garment District (100),163.2608695652174
+Weekend,4,249,1286,249,Manhattan,West Village,West Village (249),160.75
+Weekday,2,79,3682,79,Manhattan,East Village,East Village (79),160.08695652173913
+Weekday,5,132,3654,132,Queens,JFK Airport,JFK Airport (132),158.8695652173913
+Weekday,5,186,3367,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),146.3913043478261
+Weekend,7,236,1165,236,Manhattan,Upper East Side North,Upper East Side North (236),145.625
+Weekend,6,186,1153,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),144.125
+Weekday,2,48,3290,48,Manhattan,Clinton East,Clinton East (48),143.04347826086956
+Weekday,2,230,3279,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),142.56521739130434
+Weekday,1,161,3262,161,Manhattan,Midtown Center,Midtown Center (161),141.82608695652175
+Weekend,7,230,1109,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),138.625
+Weekday,1,249,3140,249,Manhattan,West Village,West Village (249),136.52173913043478
+Weekday,1,148,3139,148,Manhattan,Lower East Side,Lower East Side (148),136.47826086956522
+Weekday,1,132,3137,132,Queens,JFK Airport,JFK Airport (132),136.3913043478261
+Weekend,6,48,1077,48,Manhattan,Clinton East,Clinton East (48),134.625
+Weekday,1,164,3087,164,Manhattan,Midtown South,Midtown South (164),134.2173913043478
+Weekend,4,114,1062,114,Manhattan,Greenwich Village South,Greenwich Village South (114),132.75
+Weekday,1,68,2991,68,Manhattan,East Chelsea,East Chelsea (68),130.04347826086956
+Weekday,3,79,2985,79,Manhattan,East Village,East Village (79),129.7826086956522
+Weekday,1,234,2972,234,Manhattan,Union Sq,Union Sq (234),129.2173913043478
+Weekend,7,237,950,237,Manhattan,Upper East Side South,Upper East Side South (237),118.75
+Weekday,4,48,2720,48,Manhattan,Clinton East,Clinton East (48),118.26086956521739
+Weekend,7,263,938,263,Manhattan,Yorkville West,Yorkville West (263),117.25
+Weekday,3,230,2683,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),116.65217391304348
+Weekday,2,148,2682,148,Manhattan,Lower East Side,Lower East Side (148),116.6086956521739
+Weekend,4,107,924,107,Manhattan,Gramercy,Gramercy (107),115.5
+Weekend,7,107,923,107,Manhattan,Gramercy,Gramercy (107),115.375
+Weekend,7,238,915,238,Manhattan,Upper West Side North,Upper West Side North (238),114.375
+Weekday,3,48,2630,48,Manhattan,Clinton East,Clinton East (48),114.34782608695652
+Weekend,7,100,908,100,Manhattan,Garment District,Garment District (100),113.5
+Weekend,5,79,895,79,Manhattan,East Village,East Village (79),111.875
+Weekend,5,48,888,48,Manhattan,Clinton East,Clinton East (48),111.0
+Weekday,2,68,2533,68,Manhattan,East Chelsea,East Chelsea (68),110.1304347826087
+Weekday,4,79,2418,79,Manhattan,East Village,East Village (79),105.1304347826087
+Weekday,4,230,2391,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),103.95652173913044
+Weekday,2,249,2313,249,Manhattan,West Village,West Village (249),100.56521739130434
+Weekend,6,100,793,100,Manhattan,Garment District,Garment District (100),99.125
+Weekend,5,164,765,164,Manhattan,Midtown South,Midtown South (164),95.625
+Weekday,2,164,2152,164,Manhattan,Midtown South,Midtown South (164),93.56521739130434
+Weekday,3,68,2124,68,Manhattan,East Chelsea,East Chelsea (68),92.34782608695652
+Weekday,3,148,2105,148,Manhattan,Lower East Side,Lower East Side (148),91.52173913043478
+Weekday,3,249,1996,249,Manhattan,West Village,West Village (249),86.78260869565217
+Weekend,6,230,686,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),85.75
+Weekday,5,162,1928,162,Manhattan,Midtown East,Midtown East (162),83.82608695652173
+Weekday,5,236,1924,236,Manhattan,Upper East Side North,Upper East Side North (236),83.65217391304348
+Weekend,5,230,668,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),83.5
+Weekday,2,234,1896,234,Manhattan,Union Sq,Union Sq (234),82.43478260869566
+Weekday,5,263,1882,263,Manhattan,Yorkville West,Yorkville West (263),81.82608695652173
+Weekday,5,230,1863,230,Manhattan,Times Sq/Theatre District,Times Sq/Theatre District (230),81.0
+Weekend,6,79,638,79,Manhattan,East Village,East Village (79),79.75
+Weekday,5,170,1789,170,Manhattan,Murray Hill,Murray Hill (170),77.78260869565217
+Weekday,5,141,1778,141,Manhattan,Lenox Hill West,Lenox Hill West (141),77.30434782608695
+Weekday,2,186,1768,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),76.8695652173913
+Weekday,2,161,1747,161,Manhattan,Midtown Center,Midtown Center (161),75.95652173913044
+Weekend,6,170,604,170,Manhattan,Murray Hill,Murray Hill (170),75.5
+Weekend,6,263,601,263,Manhattan,Yorkville West,Yorkville West (263),75.125
+Weekend,6,107,588,107,Manhattan,Gramercy,Gramercy (107),73.5
+Weekend,5,148,576,148,Manhattan,Lower East Side,Lower East Side (148),72.0
+Weekend,6,238,567,238,Manhattan,Upper West Side North,Upper West Side North (238),70.875
+Weekday,4,186,1614,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),70.17391304347827
+Weekday,4,68,1571,68,Manhattan,East Chelsea,East Chelsea (68),68.30434782608695
+Weekend,5,68,541,68,Manhattan,East Chelsea,East Chelsea (68),67.625
+Weekday,3,164,1471,164,Manhattan,Midtown South,Midtown South (164),63.95652173913044
+Weekday,4,148,1363,148,Manhattan,Lower East Side,Lower East Side (148),59.26086956521739
+Weekend,5,90,465,90,Manhattan,Flatiron,Flatiron (90),58.125
+Weekday,4,249,1306,249,Manhattan,West Village,West Village (249),56.78260869565217
+Weekend,5,186,451,186,Manhattan,Penn Station/Madison Sq West,Penn Station/Madison Sq West (186),56.375
+Weekend,5,107,438,107,Manhattan,Gramercy,Gramercy (107),54.75
+Weekday,4,164,1199,164,Manhattan,Midtown South,Midtown South (164),52.130434782608695
+Weekday,4,100,1198,100,Manhattan,Garment District,Garment District (100),52.08695652173913
+Weekday,3,114,1163,114,Manhattan,Greenwich Village South,Greenwich Village South (114),50.56521739130435
+Weekday,4,141,1157,141,Manhattan,Lenox Hill West,Lenox Hill West (141),50.30434782608695
+Weekday,3,163,1122,163,Manhattan,Midtown North,Midtown North (163),48.78260869565217
+Weekday,3,246,1096,246,Manhattan,West Chelsea/Hudson Yards,West Chelsea/Hudson Yards (246),47.65217391304348
