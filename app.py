@@ -12,7 +12,7 @@ import streamlit as st
 st.set_page_config(
     page_title="NYC Taxi Travel Patterns",
     page_icon="🚕",
-    layout="wide"
+    layout="centered"
 )
 
 DATA_DIR = Path(__file__).resolve().parent / "data"
@@ -121,6 +121,8 @@ st.markdown(
     The busiest day in the dataset was
     **{busiest_day['date'].strftime('%B %d, %Y')}**,
     with **{busiest_day['trip_count']:,.0f} pickups**.
+    Notably, daily pickups dropped sharply on January 4,
+    reflecting severe winter storm disruptions in New York City.
     Looking at daily activity provides a broader context
     for understanding how taxi usage changes throughout
     the month.
@@ -250,7 +252,7 @@ driver = alt.Chart(hourly).mark_rect(
 ).add_params(
     selection
 ).properties(
-    width=680,
+    width=480,
     height=100,
     title="Average Taxi Pickups by Day Type and Hour"
 )
@@ -290,7 +292,7 @@ driven = alt.Chart(top_zones).mark_bar(
 ).transform_filter(
     selection
 ).properties(
-    width=680,
+    width=480,
     height=350,
     title="Top 10 Pickup Zones for the Selected Period"
 )
@@ -351,7 +353,7 @@ borough_chart = alt.Chart(borough).mark_bar(
     x=alt.X(
         "trip_count:Q",
         title="Total Taxi Pickups",
-        axis=alt.Axis(format="~s")
+        axis=alt.Axis(format="~s", tickCount=8)
     ),
     y=alt.Y(
         "Borough:N",
